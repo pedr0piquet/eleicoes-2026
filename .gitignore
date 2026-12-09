@@ -7,6 +7,11 @@
 secao/
 *.zip
 
+# arquivos locais (rascunhos e anotações)
+CLAUDE.md
+file-1.ipynb
+file-2.ipynb
+
 # Python / Jupyter
 __pycache__/
 .ipynb_checkpoints/
