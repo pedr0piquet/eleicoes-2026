@@ -1,0 +1,12 @@
+# ambiente virtual
+.venv/
+
+# dados do TSE (baixar com: python baixar_dados.py)
+1t/
+2t/
+secao/
+*.zip
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
