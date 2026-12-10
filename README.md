@@ -7,13 +7,14 @@ O notebook principal é o [`perguntas.ipynb`](perguntas.ipynb). Ele está organi
 1. Quais estados e cidades trocaram de vencedor do 1º para o 2º turno?
 2. Onde a margem entre os dois candidatos mais mudou?
 3. Os votos dos candidatos eliminados parecem ter ido para quem?
-5. Os votos brancos e nulos caíram no 2º turno? Onde?
-7. Quais cidades são as mais polarizadas e quais são as mais divididas?
-8. Locais de votação vizinhos votam diferente? (a zona é escolhida pelo usuário)
-9. Como o resultado se compara entre as regiões?
-11. Alguma seção existe em um turno e não no outro?
+4. Os votos brancos e nulos caíram no 2º turno? Onde?
+   - 4.1. Os estados que diminuíram brancos e nulos preferiram qual candidato? E os que aumentaram?
+5. Quais cidades são as mais polarizadas e quais são as mais divididas?
+6. Como votaram os vizinhos? Margem por local de votação dentro de uma zona escolhida pelo usuário.
+7. Como o resultado se compara entre as regiões?
+8. Alguma seção existe em um turno e não no outro?
 
-A numeração tem lacunas porque as perguntas que dependem de dados ainda não baixados, como a abstenção e o perfil do eleitorado, ficaram para depois.
+Perguntas sobre abstenção e perfil do eleitorado dependem de outras bases do TSE e ficaram para depois.
 
 ## Como rodar
 
